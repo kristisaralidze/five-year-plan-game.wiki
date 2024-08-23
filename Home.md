@@ -1,10 +1,17 @@
-
-**Class Diagram**
+# Project Overview
+## Description
+ A city builder game where players create and manage a city, balancing budget and citizen satisfaction.
+## Technologies Used
+C#,MonoGame Framework, Unit Testing.
+Additional Tools: SpriteBatch for rendering, Content Pipeline for managing game assets, Rider.
+# Class Diagram and User Stories
+## Class Diagram
 ![ClassDiagram1](https://github.com/user-attachments/assets/ab8d1068-c1e7-4f03-9630-63ccdf046bc2)
 **
 ![ClassDiagram2](https://github.com/user-attachments/assets/f7dede93-d6f5-4ae5-b3c3-453471c1869c)
 
 ***
+## User Stories
 **Navigating the GUI**
 
 As a player, when I am interacting with the game, I want to move smoothly in the GUI so that I can easily access all the features and manage my city efficiently because ease of navigation enhances the gameplay experience.
@@ -86,3 +93,5 @@ As a player, when I need to adjust the game to my preferences, I want to open op
 As a player, when I open the game, I want to choose between loading the previous progress, starting a new game or quit the game.
 
 As a player, at any point during the gameplay, I want to be able to open the menu to choose between loading the previous progress, starting a new game, open main menu or quit the game.
+
+
